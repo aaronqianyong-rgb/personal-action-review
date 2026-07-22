@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- Split the project documentation into a Chinese-first `README.md` and a complete English `README_EN.md`.
+
 ## 1.0.0 - 2026-07-22
 
 ### Features
