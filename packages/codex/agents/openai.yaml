@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人行动复盘系统"
+  short_description: "用AI教练完成日记、周期复盘、状态追踪与长期模式沉淀"
+  default_prompt: "Use $personal-action-review to initialize my personal action review system and guide my weekly review."
