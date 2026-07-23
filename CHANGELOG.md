@@ -5,6 +5,7 @@
 ### Documentation
 
 - Split the project documentation into a Chinese-first `README.md` and a complete English `README_EN.md`.
+- Explain the product problem, value, operating mechanisms, and intended users before installation details.
 
 ## 1.0.0 - 2026-07-22
 
