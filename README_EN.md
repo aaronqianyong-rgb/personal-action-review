@@ -83,7 +83,7 @@ It is less suitable for someone who only wants a to-do list, refuses to keep any
 | Codex | `packages/codex/` | OpenAI Codex skill package with `agents/openai.yaml` |
 | WorkBuddy | `packages/workbuddy/` | WorkBuddy-compatible package with `agent_created: true` |
 
-Ready-to-install packages are available in [`dist/`](dist/) and on the [latest Release](https://github.com/aaronqianyong-rgb/personal-action-review/releases/latest).
+Ready-to-install packages are available in [`dist/`](dist/) and on the [latest Release](https://github.com/yongge-ai/personal-action-review/releases/latest).
 
 ## Installation
 

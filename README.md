@@ -83,7 +83,7 @@ AI 在这个循环中担任教练和记录员，而不是评判者：先读取�
 | Codex | `packages/codex/` | OpenAI Codex Skill，包含 `agents/openai.yaml` |
 | WorkBuddy | `packages/workbuddy/` | WorkBuddy 市场兼容版本，包含 `agent_created: true` |
 
-安装包可从 [`dist/`](dist/) 或 [最新 Release](https://github.com/aaronqianyong-rgb/personal-action-review/releases/latest) 下载。
+安装包可从 [`dist/`](dist/) 或 [最新 Release](https://github.com/yongge-ai/personal-action-review/releases/latest) 下载。
 
 ## 安装
 
