@@ -6,6 +6,12 @@ status: active
 
 # YYYY Annual Review
 
+## Direction And Outcomes
+
+## Project Portfolio
+
+## Business Or Personal Signals
+
 ## Essential Change In The Person
 
 ## Outcomes And Missed Outcomes

@@ -12,14 +12,21 @@ status: active
 1.
 2.
 
+## Operating Snapshot
+
+- Active projects:
+- Blocked or waiting:
+- Inbox attention:
+- OPC metric pulse:
+
 ## Plan
 
-### Hard Commitments (Maximum Two)
+### Priority Outcomes (Maximum Two)
 
-- [ ] Observable output 1
-- [ ] Observable output 2
+- [ ] Observable output 1 — project:
+- [ ] Observable output 2 — project:
 
-### Other Commitments
+### Supporting Tasks
 
 - [ ]
 
@@ -41,13 +48,17 @@ status: active
 
 ### Outcomes
 
-| Commitment | Status | Evidence |
-|---|---|---|
-| | | |
+| Priority outcome | Project | Status | Evidence |
+|---|---|---|---|
+| | | | |
+
+### Project And Task Flow
 
 ### Capacity And Choices
 
 ### Obstacles
+
+### Metrics: Facts, Inference, Unknowns
 
 ### Insight Routing
 

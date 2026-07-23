@@ -12,9 +12,13 @@ status: active
 
 ## Important Outcomes
 
-- [ ] Outcome 1 — evidence:
-- [ ] Outcome 2 — evidence:
-- [ ] Outcome 3 — evidence:
+| Outcome | Domain | Evidence | Timeframe | Status |
+|---|---|---|---|---|
+| | business / personal | | | proposed |
+
+## Linked Projects
+
+- [[projects/active]]
 
 ## Milestones
 

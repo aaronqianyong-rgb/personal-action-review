@@ -8,6 +8,12 @@ status: active
 
 ## Annual Direction
 
+## Project Portfolio
+
+## Task Flow
+
+## OPC Metrics
+
 ## Pattern Change
 
 ## Learning That Became Usable

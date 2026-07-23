@@ -1,5 +1,7 @@
 ---
 type: review-agent-state
+system_version: 1.1.0
+mode: undecided
 updated: YYYY-MM-DD
 current_week: YYYY-WXX
 last_completed_weekly_review: null
@@ -12,9 +14,12 @@ open_hypotheses: []
 
 ## Current Cycle
 
+- Mode: undecided
 - Current week:
 - Current month:
 - Current annual direction: [[goals/annual/current]]
+- Active projects: [[projects/active]]
+- Task inbox: [[tasks/inbox]]
 
 ## Overdue Or Pending
 

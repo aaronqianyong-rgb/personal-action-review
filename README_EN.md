@@ -1,154 +1,141 @@
-# Personal Action Review
+# OPC Action OS
+
+**Goals · Projects · Tasks · Reviews · Insights**
 
 [中文](README.md) | [English](README_EN.md)
 
-An AI-guided personal action loop with durable storage in Markdown or Obsidian. It connects goals, journals, weekly reviews, monthly reviews, quarterly reviews, and annual reviews into one sustainable workflow.
+Current version: **v1.1.0**
 
-> This is not another to-do list or a collection of review templates. It addresses a harder question: **Why do we keep failing in similar ways even when we know what to do, and how can each review change the next action?**
+OPC Action OS is an AI Skill for one-person companies, independent professionals, and long-term personal operators. It stores durable state in Markdown or Obsidian and connects business or personal goals, active projects, task execution, periodic reviews, and behavioral insight.
 
-## The Problem It Solves
+The repository remains named `personal-action-review` for installation and release compatibility. The public product name is **OPC Action OS** starting with v1.1.0.
 
-Personal goal systems often break in the same recurring loop:
+> It is not a complete SaaS and does not replace professional project management or accounting software. The current release is a locally installed AI Skill, workflow, and template system.
 
-- Goals are too large, so a busy week produces no deliverable outcome
-- Journals accumulate but never influence goals or plans
-- Reviews stop at “good” or “bad” without identifying the underlying behavior
-- AI starts from zero in every conversation and lacks personal context
-- Procrastination, avoidance, or constant new projects appear repeatedly without enough evidence to call them stable patterns
-- A new week begins and the previous week's insight disappears
+## The Problem
 
-Personal Action Review connects these broken stages so that recording, reflection, insight, and action form one loop.
+Solo operators rarely lack tasks. They lack a reliable connection between direction and daily action:
 
-## Core Value
+- large goals do not become observable outcomes;
+- too many projects remain active;
+- captured tasks are mistaken for commitments;
+- busy weeks create little verifiable movement;
+- metrics, journals, and reviews remain disconnected;
+- AI forgets previous commitments and recurring friction;
+- one intense event becomes an unsupported personality or business conclusion.
 
-| Value | How the system creates it |
-| --- | --- |
-| Improve goal completion | Reduce abstract goals to verifiable minimum deliverables and explicit next actions |
-| Prevent repeated failure | Look for repeated evidence across journals and review cycles instead of judging one week |
-| Give AI durable context | Store confirmed goals, state, hypotheses, and patterns in long-term Markdown memory |
-| Prevent unsupported AI conclusions | Separate facts, inference, and unknowns; hold insights until evidence supports promotion |
-| Turn reflection into reality | End every review with trade-offs, commitments, and the next cycle's schedule |
-| Preserve data ownership | Keep long-term memory in the user's own readable, editable, portable workspace |
-
-## How It Works
+The system creates this loop:
 
 ```mermaid
 flowchart LR
-    A[Goals and commitments] --> B[Real-world action]
-    B --> C[Journal facts and experience]
-    C --> D[Weekly, monthly, annual review]
-    D --> E[Outcomes, friction, insights]
-    E --> F{Enough evidence?}
-    F -->|Not yet| G[Hold as hypothesis and review later]
-    F -->|Repeated evidence| H[Promote to personal pattern]
-    G --> I[Adjust the next cycle]
-    H --> I
-    I --> A
+    A[Direction and goals] --> B[Active projects]
+    B --> C[Milestones and next actions]
+    C --> D[Tasks and factual records]
+    D --> E[Weekly, monthly, quarterly, annual reviews]
+    E --> F[Decisions, hypotheses, Patterns]
+    F --> A
 ```
 
-AI acts as coach and recorder inside this loop, not as a judge. It reads current state and relevant history, asks one question at a time, and writes confirmed conclusions back to the appropriate files. Every review ends by turning insight into a concrete commitment.
+## Two Modes
 
-### Six Operating Mechanisms
+| Mode | Intended user | Difference |
+|---|---|---|
+| `opc` | One-person companies, founders, consultants, creators | Adds business context, active-project portfolio, and lightweight sourced metrics |
+| `personal` | Personal goals and long-term life systems | Keeps goals, tasks, reviews, and insights without requiring business metrics |
 
-1. **State recovery**: read review state, previous commitments, and relevant journals before each session.
-2. **Fact/inference separation**: label facts, AI inference, and unknowns explicitly.
-3. **Holding mechanism**: place one-off insights in a hypothesis area with review conditions instead of labeling the person.
-4. **Pattern promotion**: move behavior into the formal pattern library only after repeated cross-cycle evidence.
-5. **Minimum viable delivery**: shrink oversized or repeatedly delayed goals to an output that can be exported, sent, or verified.
-6. **Closed-loop writeback**: update state, patterns, and the next plan instead of merely producing a report.
+## Included In v1.1.0
 
-## Who It Is For
+- Verifiable annual outcomes and deliberate non-goals
+- Active-project portfolio with a default work-in-progress limit of three
+- Task inbox with explicit next, scheduled, waiting, done, and dropped states
+- Weekly planning with at most two priority outcomes
+- Monthly, quarterly, and annual reviews across direction, projects, tasks, metrics, and capacity
+- Optional OPC metrics dashboard that records sources and separates observation from causal inference
+- Evidence-based hypotheses and Pattern promotion
+- Local Markdown memory and an idempotent initializer
+- Separate Codex and WorkBuddy packages
 
-- Founders, managers, and independent professionals balancing several projects and trade-offs
-- People who repeatedly procrastinate, over-scope goals, or open new projects and want to understand their execution patterns
-- Markdown, Obsidian, or local-file users who want AI with durable personal memory
-- Long-term thinkers who want journals, goals, and periodic reviews to work as one system
-- People willing to provide real evidence and validate AI insights collaboratively
+## Workspace
 
-It is less suitable for someone who only wants a to-do list, refuses to keep any process record, or expects AI to make personal life judgments on their behalf.
-
-## What You Can Do With It
-
-- Ask AI to initialize a clean personal review workspace
-- Dictate a journal entry and let AI structure and save it to the correct date
-- Run weekly, monthly, quarterly, or annual reviews through one-question-at-a-time coaching
-- Inspect review status, previous commitments, overdue items, and the next required action
-- Review multiple cycles to identify recurring friction and behavior patterns
-- Write confirmed insights back to hypotheses, patterns, and the next-cycle plan
-
-## Platform Packages
-
-| Package | Source | Use |
-| --- | --- | --- |
-| Codex | `packages/codex/` | OpenAI Codex skill package with `agents/openai.yaml` |
-| WorkBuddy | `packages/workbuddy/` | WorkBuddy-compatible package with `agent_created: true` |
-
-Ready-to-install packages are available in [`dist/`](dist/) and on the [latest Release](https://github.com/yongge-ai/personal-action-review/releases/latest).
+```text
+review-workspace/
+├── 000-system/
+│   ├── opc-profile.md
+│   ├── review-state.md
+│   └── review-profile.md
+├── goals/
+├── projects/active.md
+├── tasks/inbox.md
+├── metrics/dashboard.md
+├── journal/
+└── insight/
+    ├── hypotheses.md
+    └── pattern/
+```
 
 ## Installation
 
 ### Codex
 
-1. Download `personal-action-review-codex-v1.0.0.zip`.
+1. Download `personal-action-review-codex-v1.1.0.zip`.
 2. Extract it into the Codex Skills directory as `personal-action-review`.
-3. Start a new task and ask the AI to initialize or run the personal action review workflow.
+3. Ask the AI to initialize either OPC or personal mode.
 
 ### WorkBuddy
 
-1. Download `personal-action-review-workbuddy-v1.0.0.zip`.
-2. Import the ZIP through WorkBuddy's skill installation or publishing interface.
-3. Ask the AI to initialize or run the personal action review workflow.
+1. Download `personal-action-review-workbuddy-v1.1.0.zip`.
+2. Import it through WorkBuddy's skill installation or publishing interface.
+3. Ask the AI to initialize either OPC or personal mode.
 
-## Initialize A Review Workspace
-
-Both packages include an idempotent initializer. It creates missing folders and templates without overwriting existing files:
+Both packages include an idempotent initializer:
 
 ```bash
 bash scripts/init_review_system.sh /path/to/review-workspace
 ```
 
-The generated workspace includes journals, periodic reviews, goals, patterns, hypotheses, identity, and review-state files.
+### Upgrade From v1.0.0
+
+1. Back up the existing workspace.
+2. Install the v1.1.0 Skill package.
+3. Run the initializer against the existing workspace. It adds missing OPC profile, project, task, and metric files without overwriting existing records.
+4. Ask the AI to read the existing state and choose `opc` or `personal` mode.
 
 ## Suggested Prompts
 
 ```text
-Initialize a personal action review system for me.
+Initialize OPC Action OS for my one-person company. Help me clarify one annual direction and no more than three active projects.
 ```
 
 ```text
-Let's write today's journal.
+Capture these ideas in my task inbox. Do not treat them as weekly commitments yet.
 ```
 
 ```text
-Guide me through this week's review. Read this week's journals and last week's commitments first, then ask one question at a time.
+Guide this week's review across priority outcomes, active projects, task inbox, and sourced business metrics.
 ```
 
 ```text
-Review the last four weeks and identify recurring patterns supported by evidence. Hold immature insights as hypotheses.
+Review the last four weeks. Separate facts, inference, and unknowns, and hold immature insight as a hypothesis.
 ```
 
-## Design Principles
+## Boundaries
 
-- **Action first**: every review must end with a concrete next action.
-- **Evidence before labels**: recurring patterns require repeated factual support.
-- **Minimum viable delivery**: reduce oversized goals to observable outputs.
-- **Human confirmation**: AI must never silently rewrite identity-level conclusions.
-- **Privacy by default**: public packages contain no personal journals, goals, or private examples.
+- The current version is a local Skill and workflow system, not a finished commercial platform.
+- It does not collect revenue, customer, or platform data without explicit input or authorization.
+- It must not invent completed outcomes, metric values, or customer evidence.
+- AI supports organization, questioning, and analysis; the human remains responsible for decisions.
+- The system should become smaller when its maintenance cost exceeds the decisions it improves.
 
-## Repository Structure
+## Versioning
 
-```text
-personal-action-review/
-├── packages/
-│   ├── codex/
-│   └── workbuddy/
-├── dist/
-├── CHANGELOG.md
-├── CHANGELOG.zh.md
-├── LICENSE
-└── VERSION
-```
+The project uses semantic versioning:
+
+- `MAJOR`: incompatible structural or workflow changes
+- `MINOR`: backward-compatible capabilities
+- `PATCH`: fixes and documentation improvements
+
+See [`VERSION`](VERSION), [`CHANGELOG.md`](CHANGELOG.md), and [`CHANGELOG.zh.md`](CHANGELOG.zh.md). Older packages remain available for rollback.
 
 ## License
 
-This project is licensed under the MIT License. Anyone may use, modify, and redistribute it while retaining the copyright and license notice.
+MIT License. Anyone may use, modify, and redistribute the project while retaining the copyright and license notice.

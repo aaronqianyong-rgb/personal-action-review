@@ -6,6 +6,12 @@ status: active
 
 # YYYY-QX Quarterly Review
 
+## Direction And Outcomes
+
+## Project Portfolio And Real-World Feedback
+
+## Metrics Worth Keeping
+
 ## Pattern Trajectories
 
 ## Real-World Feedback

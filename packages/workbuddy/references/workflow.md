@@ -14,17 +14,19 @@
 Read these files when present:
 
 1. `000-system/review-state.md`
-2. `000-system/review-profile.md`
-3. `goals/identity.md`
-4. `goals/annual/current.md`
-5. `insight/hypotheses.md`
-6. Active Pattern files linked by the profile or state
+2. `000-system/opc-profile.md`
+3. `000-system/review-profile.md`
+4. `goals/identity.md`
+5. `goals/annual/current.md`
+6. `projects/active.md`
+7. `tasks/inbox.md`
+8. `metrics/dashboard.md` in OPC mode
+9. `insight/hypotheses.md`
+10. Active Pattern files linked by the profile or state
 
-State any overdue cycle briefly. An overdue monthly or quarterly review does not block the current weekly review, but it must not remain invisible.
+State overdue cycles, blocked projects, and unsorted inbox items briefly. Separate:
 
-Separate the material into:
-
-- **Fact**: events, outputs, schedules, direct quotations, user-confirmed feelings.
+- **Fact**: events, outputs, schedules, source metrics, direct quotations, confirmed feelings.
 - **Inference**: the AI's current interpretation.
 - **Unknown**: important questions without enough evidence.
 
@@ -33,89 +35,82 @@ Separate the material into:
 ### Read
 
 - Shared startup files
-- Current weekly file
-- Previous two or three weekly files
-- Previous tracking card
+- Current and previous two or three weekly files
 - Journal entries inside the week
 - Current monthly file when present
 
 ### Dialogue
 
-1. Share two or three observations before asking questions: growth first, then tension.
-2. Verify the previous tracking card with concrete evidence.
-3. Ask how many substantial lines of work actually ran during the week.
-4. Explore one high-value journal moment or emerging question.
-5. Examine each major obstacle once; avoid repeated interrogation.
+1. Share two or three observations: growth first, then tension.
+2. Verify previous priority outcomes with concrete evidence.
+3. Review movement, blockage, or unnecessary continuation across active projects.
+4. Triage the task inbox; capture is not commitment.
+5. In OPC mode, review only metrics with a named source and discuss changes without inventing causality.
 6. Distinguish deliberate choice, insufficient capacity, avoidance, and external constraint.
-7. Ask the user what matters next week, then help narrow it to at most two hard commitments.
-8. Put each hard commitment into a real time block and define an observable output.
+7. Route important interpretations to weekly signal, hypothesis, or Pattern.
+8. Ask what matters next week, then narrow to at most two priority outcomes.
+9. Give each priority outcome an observable output, linked project, and protected time.
 
 ### Write
 
-- Update the weekly review using `assets/weekly-template.md` as guidance.
-- Route a single-week signal only into the weekly file.
-- Route an important but unproven interpretation into `insight/hypotheses.md`.
-- Create or update a formal Pattern only when promotion criteria are met.
-- Update the concise profile and review state.
+- Update the weekly review using `assets/weekly-template.md`.
+- Update project status, milestone, or next action only when confirmed.
+- Move triaged tasks from inbox into the appropriate project, schedule, waiting state, or dropped state.
+- Update metric values only from user-provided or authorized sources.
+- Update hypotheses, Patterns, concise profile, and review state as needed.
 
 ## Monthly Review
 
-### Read
+Read all weekly files, journals, annual direction, active projects, task flow, relevant metrics, hypotheses, and Patterns.
 
-- Shared startup files
-- All weekly files in the month
-- All journal files in the month
-- Monthly goals and annual direction
-- Relevant knowledge or learning notes created during the month
+Review:
 
-### Dialogue Across Four Dimensions
+1. **Direction**: what moved, stalled, changed, or became irrelevant?
+2. **Portfolio**: which projects should continue, pause, complete, or stop?
+3. **Task flow**: where did work repeatedly remain captured but uncommitted?
+4. **OPC pulse**: what do sourced metrics show, and what remains unknown?
+5. **Pattern change**: what strengthened, loosened, or needs more evidence?
+6. **Human change**: what changed in emotion, identity, energy, or working conditions?
 
-1. **Annual direction**: what moved, stalled, changed, or became irrelevant?
-2. **Pattern change**: what strengthened, loosened, transformed, or needs more evidence?
-3. **Learning**: what became usable knowledge, and what remained interesting but peripheral?
-4. **Human change**: what changed in emotion, relationships, identity, energy, or self-understanding?
-
-Review every open hypothesis. Assign exactly one outcome: continue, promote, merge, or withdraw.
-
-End by agreeing on the next month's primary direction. Update state, profile, Pattern files, and the next monthly file.
+Assign each open hypothesis one outcome: continue, promote, merge, or withdraw. End with one primary direction for the next month and update the relevant source-of-truth files.
 
 ## Quarterly Review
 
-Read the quarter's monthly reviews, open hypotheses, active Patterns, annual goals, and major life events.
+Read the quarter's monthly reviews, goals, project portfolio, relevant metrics, decisions, hypotheses, Patterns, and major events.
 
 Answer:
 
-- Which Patterns are changing direction?
-- Where did action create real-world feedback?
-- Did the annual strategy remain valid?
-- What should stop, continue, or receive a protected block next quarter?
-- Has the user's self-definition changed enough to propose an identity update?
+- Did the strategy remain valid?
+- Which projects created real-world feedback?
+- Which projects consumed capacity without sufficient evidence?
+- Which metrics are useful enough to retain?
+- What should stop, continue, or receive protected capacity?
+- Has self-definition changed enough to propose an identity update?
 
-Do not update identity files without user confirmation.
+Do not update identity files without confirmation.
 
 ## Annual Review
 
-Read quarterly reviews, annual goals, Pattern trajectories, important journals, and user-confirmed identity files.
+Read quarterly reviews, annual goals, project outcomes, relevant metrics, Pattern trajectories, important journals, and confirmed identity files.
 
 Focus on:
 
-- essential change in the person, not a chronological activity dump;
 - outcomes and missed outcomes without moral judgment;
-- repeated conditions that enabled good work;
+- business or personal direction changes;
+- projects and conditions that produced real feedback;
 - Patterns transformed, retained, or newly visible;
-- the next year's direction, constraints, and deliberate non-goals.
+- next year's direction, constraints, and deliberate non-goals.
 
 ## Acceptance Checklist
 
-Before ending any completed review, confirm:
-
-- [ ] The user confirmed material facts.
-- [ ] Facts and AI inferences are visibly separated.
-- [ ] The previous tracking card was answered when applicable.
-- [ ] Real workload and capacity were checked.
+- [ ] The user confirmed material facts and metric sources.
+- [ ] Facts, inference, and unknowns are visibly separated.
+- [ ] Previous priority outcomes were answered when applicable.
+- [ ] Active-project load and real capacity were checked.
+- [ ] Inbox capture was not treated as automatic commitment.
 - [ ] Growth and Pattern loosening were noticed, not only problems.
-- [ ] New insights were routed to weekly, hypotheses, or Pattern correctly.
-- [ ] Counterevidence was checked for any Pattern claim.
-- [ ] Next-cycle commitments are observable; weekly hard commitments are at most two.
-- [ ] `review-state.md` was updated.
+- [ ] Insights were routed to signal, hypothesis, or Pattern correctly.
+- [ ] Counterevidence was checked for any Pattern or causal claim.
+- [ ] Next-cycle priority outcomes are observable and at most two.
+- [ ] Project, task, metric, profile, and state files were updated only where needed.
 - [ ] Any incomplete step has a recorded reason and next review point.
